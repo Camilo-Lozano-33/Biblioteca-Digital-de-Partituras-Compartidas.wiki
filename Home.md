@@ -1,5 +1,5 @@
 
-Proyecto Arquitectura de Sistemas, primer corte - Biblioteca personal
+Proyecto Biblioteca digital de partituras compartidas, primer corte 
 
 | Integrantes              | Correo                                         | Rol           |
 |--------------------------|------------------------------------------------|---------------|
