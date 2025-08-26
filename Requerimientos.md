@@ -15,4 +15,4 @@
 | RQ-11 | Calificaciones y comentarios: un usuario puede dejar **una** calificación (1–5) y comentario por partitura; puede editar o borrar su propio comentario. Promedio visible en el listado. |
 | RQ-12 | Historial del usuario: ver **mis partituras subidas** y **mis descargas** (ordenadas por fecha). |
 | RQ-13 | Validaciones y mensajes de error claros (campos requeridos, tamaño/formato de archivo, permisos por rol). |
-| RQ-14 | Seguridad mínima: protección de rutas según rol, rate limit básico en login, sanitización de entradas para prevenir inyección XSS/SQL. |
+
