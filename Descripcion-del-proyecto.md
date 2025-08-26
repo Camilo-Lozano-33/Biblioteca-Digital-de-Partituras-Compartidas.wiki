@@ -6,4 +6,4 @@ La solución se centrará en operaciones CRUD para partituras y en un sistema de
 
 El sistema registrará descargas (quién y cuándo) y permitirá calificaciones y comentarios simples por partitura (1 a 5 estrellas y texto), de modo que la comunidad pueda identificar material de mejor calidad. El administrador podrá moderar partituras y comentarios inapropiados.
 
-Se prioriza un MVP realista y mantenible por una sola persona en 3 meses: sin pasarelas de pago, sin microservicios ni integraciones complejas. Se contemplan mensajes de error claros y validaciones de campos para ofrecer una experiencia de uso fluida y confiable, respetando las condiciones de licencia declaradas por cada usuario.
+Se prioriza un MVP (Producto Minimo Viable) realista y mantenible por una sola persona en 3 meses: sin pasarelas de pago, sin microservicios ni integraciones complejas. Se contemplan mensajes de error claros y validaciones de campos para ofrecer una experiencia de uso fluida y confiable, respetando las condiciones de licencia declaradas por cada usuario.
