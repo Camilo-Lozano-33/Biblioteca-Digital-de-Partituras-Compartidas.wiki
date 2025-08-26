@@ -1,5 +1,5 @@
 
-Proyecto Biblioteca digital de partituras compartidas, primer corte 
+Proyecto Biblioteca digital de partituras compartidas
 
 | Integrantes              | Correo                                         | Rol           |
 |--------------------------|------------------------------------------------|---------------|
