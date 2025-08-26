@@ -4,7 +4,7 @@
 |-------|-------------|
 | RQ-1  | Autenticación de usuarios con correo y contraseña: registro, inicio de sesión y cierre de sesión. Contraseñas almacenadas con hash. |
 | RQ-2  | Roles básicos: **usuario** (gestiona sus partituras, comenta y califica) y **administrador** (modera contenido y gestiona usuarios). |
-| RQ-3  | Crear partitura: subir archivo **PDF** (solo .pdf, máx. 10 MB) y capturar metadatos: título, compositor, instrumento, género, dificultad, licencia (dominio público/original) y etiquetas opcionales. |
+| RQ-3  | Crear partitura: subir archivo **PDF** (solo .pdf, máx. 10 MB) y capturar metadatos: título, compositor, instrumento, género, dificultad y etiquetas opcionales. |
 | RQ-4  | Listar partituras con paginación mostrando título, compositor, instrumento, género, dificultad, promedio de calificación y acciones (ver/descargar). |
 | RQ-5  | Ver detalle de partitura: muestra metadatos completos y botón de descarga del PDF. |
 | RQ-6  | Editar y eliminar **solo** las partituras propias; el administrador puede editar/eliminar cualquier registro. |
