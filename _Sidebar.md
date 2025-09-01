@@ -6,3 +6,5 @@
 
 ### Análisis
 - [[Requerimientos]]
+- [[Historias de usuarios]]
+- [[Backlog]]
