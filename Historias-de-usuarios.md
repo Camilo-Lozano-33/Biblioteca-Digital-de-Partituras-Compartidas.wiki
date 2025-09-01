@@ -1,0 +1,14 @@
+# Historias de Usuario
+
+| Código | Nombre | Descripción | Responsable |
+|--------|---------|-------------|-------------|
+| HU001  | Registro de usuario | Como músico quiero registrarme en la plataforma con mi correo y contraseña para poder acceder a las funcionalidades del sistema y gestionar mis partituras. Esta HU es necesaria pues constituye la puerta de entrada al uso de la aplicación. | @TuUsuario |
+| HU002  | Subir partitura | Como músico quiero subir mis partituras en formato PDF con metadatos (título, compositor, instrumento, género, dificultad) para organizarlas y poder compartirlas fácilmente. Esta HU es necesaria pues permite construir la base de la biblioteca digital. | @TuUsuario |
+| HU003  | Ver listado de partituras | Como usuario quiero ver un listado paginado de partituras con su información básica para localizar de manera rápida la que me interesa descargar o consultar. Esta HU es necesaria pues facilita la exploración de la biblioteca. | @TuUsuario |
+| HU004  | Ver detalle de partitura | Como usuario quiero acceder a la información completa de una partitura y poder descargar su PDF para conocer todos sus datos y disponer del archivo. Esta HU es necesaria pues constituye una de las funcionalidades centrales del sistema. | @TuUsuario |
+| HU005  | Editar/eliminar partitura | Como usuario quiero poder editar o eliminar mis propias partituras para mantener actualizada mi biblioteca personal. Esta HU es necesaria para que cada usuario tenga control sobre su contenido. | @TuUsuario |
+| HU006  | Búsqueda de partituras | Como usuario quiero buscar partituras por título o compositor sin importar mayúsculas o minúsculas para localizar rápidamente lo que necesito. Esta HU es necesaria pues mejora la usabilidad y eficiencia del sistema. | @TuUsuario |
+| HU007  | Filtros avanzados | Como usuario quiero filtrar partituras por instrumento, género o dificultad para reducir los resultados y encontrar exactamente lo que busco. Esta HU es necesaria para facilitar la organización de grandes volúmenes de datos. | @TuUsuario |
+| HU008  | Calificación y comentarios | Como usuario quiero dejar una calificación y comentario en una partitura para expresar mi opinión y contribuir con la comunidad. Esta HU es necesaria para fomentar la colaboración y retroalimentación. | @TuUsuario |
+| HU009  | Descarga con historial | Como usuario quiero descargar partituras y que quede registrado en mi historial para tener control de lo que he consultado. Esta HU es necesaria para la trazabilidad y seguimiento del uso del sistema. | @TuUsuario |
+| HU010  | Roles y administración | Como administrador quiero gestionar usuarios y moderar partituras/comentarios para asegurar que la plataforma se use correctamente. Esta HU es necesaria para garantizar el correcto funcionamiento del sistema. | @TuUsuario |
