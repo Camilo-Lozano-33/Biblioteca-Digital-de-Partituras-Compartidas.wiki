@@ -9,3 +9,6 @@ Asistentes: Developer Camilo lozano
 | Historia de usuario | Desarrollador | Que ha hecho | Bloqueo | Que se va ha hacer | 
 |---------------------|---------------|--------------|---------|--------------------|
 | HU001 | Camilo Lozano |--------------|---------|Interfaz y funcionalidad para registro de usuario|
+| HU002 | Camilo Lozano |--------------|---------|-|
+| HU003 | Camilo Lozano |--------------|---------|Interfaz y funcionalidad para registro de usuario|
+
