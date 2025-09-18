@@ -1,13 +1,13 @@
 # No. 1
 
-fecha: 
+fecha: 18/09/2025
 
-hora: 
+hora: 9:30 a.m
 
-invitados:
+invitados: <>
 
-Asistentes: 
+Asistentes: <> 
 
 | Historia de usuario | Desarrollador | Que ha hecho | Bloqueo | Que se va ha hacer | 
 |---------------------|---------------|--------------|---------|--------------------|
-|---------------------|---------------|--------------|---------|--------------------|
+| HU001 | Camilo Lozano |--------------|---------|--------------------|
