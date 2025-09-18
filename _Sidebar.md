@@ -3,8 +3,8 @@
 - [[Metodología]]
 
 ---
-### Daily
-- [[Spring 1]]
+### Seguimiento
+- [[Daily]]
 
 ---
 ### Análisis
