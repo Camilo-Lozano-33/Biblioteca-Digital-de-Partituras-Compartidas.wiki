@@ -10,4 +10,4 @@ Asistentes: <>
 
 | Historia de usuario | Desarrollador | Que ha hecho | Bloqueo | Que se va ha hacer | 
 |---------------------|---------------|--------------|---------|--------------------|
-| HU001 | Camilo Lozano |--------------|---------|--------------------|
+| HU001 | Camilo Lozano |--------------|---------|Interfaz y funcionalidad para registro de usuario|
