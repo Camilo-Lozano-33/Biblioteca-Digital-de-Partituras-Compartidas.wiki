@@ -4,7 +4,7 @@
 
 | Código | HU | PHU* | Sprint1 | Sprint2 | Sprint3 | Responsable |
 |--------|----|------|---------|---------|---------|-------------|
-| HU001  | Registro de usuario | S  | X |   |   | Camilo |
+| [HU001]  | Registro de usuario | S  | X |   |   | Camilo |
 | HU002  | Subida de partituras | M  | X |   |   | Camilo |
 | HU003  | Visualizar listado | S  | X |   |   | Camilo  |
 | HU004  | Detalle de partitura | M  |   | X |   | Camilo  |
