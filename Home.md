@@ -1,5 +1,4 @@
-
-Proyecto Biblioteca digital de partituras compartidas
+Aplicación web que permite a músicos y estudiantes subir, buscar, organizar y descargar partituras clasificadas por instrumento, género y nivel de dificultad. Incluye módulos de gestión de usuarios, reseñas y comentarios para fomentar la colaboración y el aprendizaje musical.
 
 | Integrantes              | Correo                                         | Rol           |
 |--------------------------|------------------------------------------------|---------------|
