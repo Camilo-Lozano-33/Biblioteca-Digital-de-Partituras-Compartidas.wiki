@@ -1,16 +1,4 @@
-# No. 4 - Sprint 1
 
-fecha: 01/10/2025  -  hora: 7:49 p.m
-
-invitados: <>
-
-Asistentes: Developer Camilo lozano
-
-| Historia de usuario | Desarrollador | Que ha hecho | Bloqueo | Que se va ha hacer | 
-|---------------------|---------------|--------------|---------|--------------------| 
-| HU001 | Camilo Lozano |Todo el backEnd y froned como la solucion a problema de registro|Ninguno por ahora |Realizar mas pruebas|
-| HU002 | Camilo Lozano |Todo el backEnd y fronend |Ninguno por ahora |Realizar mas pruebas|
-| HU003 | Camilo Lozano |Todo el backEnd y fronend|Ninguno por ahora |Realizar mas pruebas|
 
 # No. 3 - Sprint 1
 
