@@ -1,4 +1,4 @@
-# Enunciado del proyecto - Biblioteca digital de partituras compartidas
+# Enunciado del proyecto - Biblioteca digital de partituras 
 
 Este proyecto consiste en el desarrollo de una aplicación móvil acompañada de una API para gestionar una biblioteca digital de partituras en la que los usuarios puedan subir y organizar partituras en formato PDF. Cada partitura se registrará con metadatos básicos como título, compositor, instrumento y género, permitiendo a estudiantes y músicos mantener su material accesible y ordenado.
 
