@@ -1,18 +1,18 @@
-
-
 # No. 3 - Sprint 1
 
 fecha: 25/09/2025  -  hora: 8:14 p.m
 
 invitados: <>
 
-Asistentes: Developer Camilo lozano
+Asistentes: Developer Camilo Lozano
 
-| Historia de usuario | Desarrollador | Que ha hecho | Bloqueo | Que se va ha hacer | 
-|---------------------|---------------|--------------|---------|--------------------| 
-| HU001 | Camilo Lozano |Creacion de interfaz de registro y inicio de sesion de usuarios |Problema con puerto a la hora de registrar usuario y problemas para subir el proyecto a github por medio de git |Solucionar problema de registro como tambien subir el archivo de manera correcta a github|
-| HU002 | Camilo Lozano |Creacion de interfaz para subida de partituras | Encontrar una forma para validar si efectivamente el archivo es un PDF con partituras|Validar PDFs subidos y subirlo a github|
-| HU003 | Camilo Lozano |Creacion y pulido de este apartado en el backend|No hubo bloqueos|Creacion de diseño de interfaz para este listado|
+| Historia de usuario | Desarrollador | Qué ha hecho | Bloqueo | Qué se va a hacer |
+|---------------------|---------------|--------------|---------|--------------------|
+| HU001 | Camilo Lozano | Finalización de la interfaz de subida de partituras con opción de arrastrar y soltar archivos | Problemas menores al validar correctamente algunos tipos de PDF | Ajustar validación de formato y subir cambios finales al repositorio |
+| HU002 | Camilo Lozano | Creación de formulario para ingresar datos del artista e instrumento asociados a la partitura | Dificultad al conectar el formulario con la base de datos | Probar la conexión y almacenar correctamente los metadatos |
+| HU003 | Camilo Lozano | Implementación del backend para visualizar el listado de partituras subidas | No hubo bloqueos | Pulir la interfaz del listado e integrar con el backend para mostrar datos reales |
+
+
 
 
 # No. 2 - Sprint 1
@@ -21,13 +21,15 @@ fecha: 21/09/2025  -  hora: 5:36 p.m
 
 invitados: <>
 
-Asistentes: Developer Camilo lozano
+Asistentes: Developer Camilo Lozano
 
-| Historia de usuario | Desarrollador | Que ha hecho | Bloqueo | Que se va ha hacer | 
-|---------------------|---------------|--------------|---------|--------------------| 
-| HU001 | Camilo Lozano |Revision/pruebas para verificar funcionalidad de la HU en el backend |No hubo bloques|Interfaz (Frontend) de la funcionalidad|
-| HU002 | Camilo Lozano |Creacion de atributos para el cumplimiento de subida de partituras | Encontrar una forma para validar si efectivamente el archivo es un PDF con partituras|Validar PDFs subidos y realizar pruebas|
-| HU003 | Camilo Lozano |No se realizo nada referente a esta historia de usuario|No hubo bloqueos|Investigacion para diseño del backend para visualizar listado|
+| Historia de usuario | Desarrollador | Qué ha hecho | Bloqueo | Qué se va a hacer |
+|---------------------|---------------|--------------|---------|--------------------|
+| HU001 | Camilo Lozano | Diseño inicial de la interfaz de subida de partituras | No hubo bloqueos | Implementar validación para aceptar únicamente archivos PDF |
+| HU002 | Camilo Lozano | Definición de estructura de datos para almacenar información de artista e instrumento | Necesidad de ajustar nombres de campos en la base de datos | Integrar el formulario con la base de datos |
+| HU003 | Camilo Lozano | Investigación sobre cómo mostrar una lista dinámica de archivos en el frontend | No hubo bloqueos | Crear los endpoints necesarios en el backend para listar partituras |
+
+
 
 # No. 1 - Sprint 1
 
@@ -35,11 +37,10 @@ fecha: 18/09/2025  -  hora: 9:30 a.m
 
 invitados: <>
 
-Asistentes: Developer Camilo lozano
+Asistentes: Developer Camilo Lozano
 
-| Historia de usuario | Desarrollador | Que ha hecho | Bloqueo | Que se va ha hacer | 
-|---------------------|---------------|--------------|---------|--------------------| 
-| HU001 | Camilo Lozano |Configuración de backend para registro de usuario |No se a implemetado la funcionalidad de registro de los usuarios|Interfaz y funcionalidad para registro de usuario|
-| HU002 | Camilo Lozano |No se realizo nada referente a esta historia de usuario|--------------|Investigacion para diseño del backend para subir PDF de partituras|
-| HU003 | Camilo Lozano |No se realizo nada referente a esta historia de usuario|--------------||
-
+| Historia de usuario | Desarrollador | Qué ha hecho | Bloqueo | Qué se va a hacer |
+|---------------------|---------------|--------------|---------|--------------------|
+| HU001 | Camilo Lozano | Configuración inicial del backend para manejo de archivos PDF | No se ha implementado aún la interfaz de subida | Diseñar la interfaz para la subida de partituras |
+| HU002 | Camilo Lozano | Investigación sobre campos necesarios para registrar metadatos de las partituras | No hubo bloqueos | Definir estructura de base de datos y preparar formulario en frontend |
+| HU003 | Camilo Lozano | No se realizó nada referente a esta historia de usuario | -------------- | Investigación para diseño del backend que muestre el listado de partituras |
