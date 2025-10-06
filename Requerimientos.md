@@ -1,4 +1,4 @@
-## 🎼 Requerimientos Funcionales – Biblioteca Digital de Partituras Compartidas
+##  Requerimientos Funcionales – Biblioteca Digital de Partituras Compartidas
 
 | Código | Nombre funcional | Descripción | Rol | Usuario funcional |
 |--------|------------------|-------------|-----|-------------------|
