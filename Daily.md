@@ -89,7 +89,7 @@ Asistentes: Developer Camilo Lozano
 
 | Historia de usuario | Desarrollador | ¿Qué ha hecho? | ¿Bloqueo? | ¿Qué se va a hacer? |
 |---------------------|---------------|--------------|---------|--------------------|
-| [HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)| Camilo Lozano | No se ha realizado nada de codigo, solo se a analizado los requerimientos de la HU | Ninguno por ahora | Empezar con lo basico de backend de subida de PDFs |
+| [HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)| Camilo Lozano | Se creo el controlador y las entidades  | Ninguno por ahora | Empezar con lo basico de backend de subida de PDFs |
 ---
 # No. 1 - Sprint 1
 
