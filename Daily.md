@@ -91,6 +91,4 @@ Asistentes: Developer Camilo Lozano
 
 | Historia de usuario | Desarrollador | Qué ha hecho | Bloqueo | Qué se va a hacer |
 |---------------------|---------------|--------------|---------|--------------------|
-| [HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)| Camilo Lozano | Configuración inicial del backend para manejo de archivos PDF | No se ha implementado aún la interfaz de subida | Diseñar la interfaz para la subida de partituras |
-| [HU002](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU002) | Camilo Lozano | Investigación sobre campos necesarios para registrar metadatos de las partituras | No hubo bloqueos | Definir estructura de base de datos y preparar formulario en frontend |
-| [HU003](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU003) | Camilo Lozano | No se realizó nada referente a esta historia de usuario | -------------- | Investigación para diseño del backend que muestre el listado de partituras |
+| [HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)| Camilo Lozano | No se ha realizado nada de codigo, solo se a analizado los requerimientos de la HU | Ninguno por ahora | Empezar con lo basico de backend de subida de PDFs |
