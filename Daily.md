@@ -79,8 +79,18 @@ Asistentes: Developer Camilo Lozano
 | [HU002](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU002) | Camilo Lozano | Definición de estructura de datos para almacenar información de artista e instrumento | Necesidad de ajustar nombres de campos en la base de datos | Integrar el formulario con la base de datos |
 | [HU003](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU003) | Camilo Lozano | Investigación sobre cómo mostrar una lista dinámica de archivos en el frontend | No hubo bloqueos | Crear los endpoints necesarios en el backend para listar partituras |
 
+# No. 2 - Sprint 1
 
+fecha: 19/09/2025  -  hora: 1:30 p.m
 
+invitados: <>
+
+Asistentes: Developer Camilo Lozano
+
+| Historia de usuario | Desarrollador | ¿Qué ha hecho? | ¿Bloqueo? | ¿Qué se va a hacer? |
+|---------------------|---------------|--------------|---------|--------------------|
+| [HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)| Camilo Lozano | No se ha realizado nada de codigo, solo se a analizado los requerimientos de la HU | Ninguno por ahora | Empezar con lo basico de backend de subida de PDFs |
+---
 # No. 1 - Sprint 1
 
 fecha: 18/09/2025  -  hora: 9:30 a.m
@@ -89,6 +99,6 @@ invitados: <>
 
 Asistentes: Developer Camilo Lozano
 
-| Historia de usuario | Desarrollador | Qué ha hecho | Bloqueo | Qué se va a hacer |
+| Historia de usuario | Desarrollador | ¿Qué ha hecho? | ¿Bloqueo? | ¿Qué se va a hacer? |
 |---------------------|---------------|--------------|---------|--------------------|
 | [HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)| Camilo Lozano | No se ha realizado nada de codigo, solo se a analizado los requerimientos de la HU | Ninguno por ahora | Empezar con lo basico de backend de subida de PDFs |
