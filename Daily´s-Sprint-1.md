@@ -32,6 +32,33 @@ Asistentes: Developer Camilo Lozano
 | [HU002](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU002) | Camilo Lozano | Definición de estructura de datos para almacenar información de artista e instrumento | Necesidad de ajustar nombres de campos en la base de datos | Integrar el formulario con la base de datos |
 | [HU003](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU003) | Camilo Lozano | Investigación sobre cómo mostrar una lista dinámica de archivos en el frontend | No hubo bloqueos | Crear los endpoints necesarios en el backend para listar partituras |
 
+# No. 4 - Sprint 1
+
+fecha: 23/09/2025  -  hora: 9:10 p.m
+
+invitados: <>
+
+Asistentes: Developer Camilo Lozano
+
+| Historia de usuario | Desarrollador | ¿Qué ha hecho? | ¿Bloqueo? | ¿Qué se va a hacer? |
+|---------------------|---------------|--------------|---------|--------------------|
+| [HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)| Camilo Lozano | La creacion de la interfaz ya fue realizada e flutter  | Error de subida de PDF persiste y no eh encontrado una solucion al problema | Se pasara esta HU a deuda tecnica para el siguiente sprint y poder continuar con el analisis de la [HU002](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU002) |
+
+---
+
+# No. 3 - Sprint 1
+
+fecha: 21/09/2025  -  hora: 6:38 p.m
+
+invitados: <>
+
+Asistentes: Developer Camilo Lozano
+
+| Historia de usuario | Desarrollador | ¿Qué ha hecho? | ¿Bloqueo? | ¿Qué se va a hacer? |
+|---------------------|---------------|--------------|---------|--------------------|
+| [HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)| Camilo Lozano | Se corrigio el error de conexion con base de datos, se aplicaron las validaciones de tamaño y formato de archivo, también se creo la plantilla de archivo para la parte visual  | Error a la hora de subir el archivo de PDF | Solucionar error de PDF y crear la interfaz n flutter para poder identificar el problema para solucionarlo de forma mas sencilla |
+
+
 ---
 
 # No. 2 - Sprint 1
