@@ -1,50 +1,100 @@
-# No. 2 - Sprint 2
+## Dailys del desarrollo del proyecto
+En este apartado se muestra el correspondiente seguimiento del cumplimiento o desarrollo de las HU correspondientes del proyecto.
 
-fecha: 16/10/2025  -  hora: 9:17 a.m
+---
 
-invitados: <>
+# **DAILY N°7 - Sprint 2**
 
-Asistentes: Developer Camilo Lozano
+**Fecha:** 17/10/2025 **Hora: 10:10 a.m.**  
+---
+**Invitados:** N.A.  
 
-| Historia de usuario | Desarrollador | Qué ha hecho | Bloqueo | Qué se va a hacer |
-|---------------------|---------------|--------------|---------|--------------------|
-| [HU004](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU004) | Camilo Lozano | La parte del backend de esta HU, ya esta realizada y parte del frontend| por ahora ninguno | Completar la parte del frontend|
-| [HU005](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU005) | Camilo Lozano | Backend creado para la busqueda y filtros de las partituras  | El problema relacionado con la HU001 (Subida de PDF)  | Solucionar el problema a la hora de subir PDf y crear el frontend para los filtros de busqueda |
+**Asistentes:** (Developer) Camilo Lozano  
 
-# No. 2 - Sprint 2
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU007](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU007)|Camilo Lozano|Se desarrolló el módulo de notificaciones para avisar al usuario cuando se agrega una nueva partitura del mismo compositor o instrumento.|No hubo bloqueantes.|Realizar pruebas de notificación en tiempo real y documentar la HU.|
 
-fecha: 14/10/2025  -  hora: 9:34 a.m
+---
 
-invitados: <>
+# **DAILY N°6 - Sprint 2**
 
-Asistentes: Developer Camilo Lozano
+**Fecha:** 16/10/2025 **Hora: 9:17 a.m.**  
+---
+**Invitados:** N.A.  
 
-| Historia de usuario | Desarrollador | Qué ha hecho | Bloqueo | Qué se va a hacer |
-|---------------------|---------------|--------------|---------|--------------------|
-| [HU004](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU004) | Camilo Lozano | La parte del backend de esta HU, ya esta realizada y parte del frontend| por ahora ninguno | Completar la parte del frontend|
-| [HU005](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU005) | Camilo Lozano | Backend creado para la busqueda y filtros de las partituras  | El problema relacionado con la HU001 (Subida de PDF)  | Solucionar el problema a la hora de subir PDf y crear el frontend para los filtros de busqueda |
+**Asistentes:** (Developer) Camilo Lozano  
 
-## Deuda tecnica
-| Historia de usuario | Desarrollador | Qué ha hecho | Bloqueo | Qué se va a hacer |
-|---------------------|---------------|--------------|---------|--------------------|
-| [HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001) | Camilo Lozano | Interfaz y funciones de esta historia de usuario | El problema aun persiste, ya que cuando se hace la subida del PDF, dicho campo sale como vacio| Solucionar dicho problema con la subida de PDF a la app|
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU006](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU006)|Camilo Lozano|Se implementó el backend para el sistema de valoraciones y comentarios sobre partituras.|No hubo bloqueantes.|Integrar el módulo de comentarios con el frontend y verificar la persistencia de datos.|
 
-# No. 1 - Sprint 2
+---
 
-fecha: 06/10/2025  -  hora: 6:20 p.m
+# **DAILY N°5 - Sprint 2**
 
-invitados: <>
+**Fecha:** 15/10/2025 **Hora: 10:05 a.m.**  
+---
+**Invitados:** N.A.  
 
-Asistentes: Developer Camilo Lozano
+**Asistentes:** (Developer) Camilo Lozano  
 
-| Historia de usuario | Desarrollador | Qué ha hecho | Bloqueo | Qué se va a hacer |
-|---------------------|---------------|--------------|---------|--------------------|
-| [HU004](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU004) | Camilo Lozano | Proceso de incorporación de detalles de la partitura subida | por ahora ninguno | generar un apartado visual para visualizar los detalles del pdf|
-| [HU005](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU005) | Camilo Lozano | Creacion de funcionalidades para poder buscar por filtros las partituras subidas | Investigar el como se pueden categorizar dichas partituras ya subidas  | Creación de la parte visual en Flutter |
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU005](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU005)|Camilo Lozano|Se completó el frontend para búsqueda y filtrado de partituras por instrumento, compositor y género.|No hubo bloqueantes.|Realizar pruebas de rendimiento y optimizar las consultas en la base de datos.|
 
-## Deuda tecnica
-| Historia de usuario | Desarrollador | Qué ha hecho | Bloqueo | Qué se va a hacer |
-|---------------------|---------------|--------------|---------|--------------------|
-| [HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001) | Camilo Lozano | Interfaz y funciones de esta historia de usuario | Un Problema persistente en la conexion entre el backend y el frontend para poder subir PDF a l interfaz| Solucionar dicho problema con la subida de PDF a la app|
+---
 
+# **DAILY N°4 - Sprint 2**
 
+**Fecha:** 14/10/2025 **Hora: 9:34 a.m.**  
+---
+**Invitados:** N.A.  
+
+**Asistentes:** (Developer) Camilo Lozano  
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU004](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU004)|Camilo Lozano|Finalizada la integración entre frontend y backend para mostrar detalles de las partituras.|No hubo bloqueantes.|Agregar mejoras visuales en la interfaz y revisar la experiencia de usuario.|
+
+---
+
+# **DAILY N°3 - Sprint 2**
+
+**Fecha:** 13/10/2025 **Hora: 11:15 a.m.**  
+---
+**Invitados:** N.A.  
+
+**Asistentes:** (Developer) Camilo Lozano  
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU003](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU003)|Camilo Lozano|Se completó la lista dinámica de partituras y la conexión con el backend para mostrar los datos reales.|No hubo bloqueantes.|Incorporar paginación y filtros de búsqueda en la vista.|
+
+---
+
+# **DAILY N°2 - Sprint 2**
+
+**Fecha:** 10/10/2025 **Hora: 9:45 a.m.**  
+---
+**Invitados:** N.A.  
+
+**Asistentes:** (Developer) Camilo Lozano  
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU002](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU002)|Camilo Lozano|Se conectó exitosamente el formulario de datos del artista con la base de datos y se implementaron validaciones en los campos.|No hubo bloqueantes.|Realizar pruebas unitarias y validar la persistencia de información en Render.|
+
+---
+
+# **DAILY N°1 - Sprint 2**
+
+**Fecha:** 08/10/2025 **Hora: 6:20 p.m.**  
+---
+**Invitados:** N.A.  
+
+**Asistentes:** (Developer) Camilo Lozano  
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)|Camilo Lozano|Se solucionó completamente el error de subida de PDF y se verificó la conexión entre frontend y backend.|No hubo bloqueantes.|Documentar la solución aplicada y cerrar la deuda técnica pendiente.|
