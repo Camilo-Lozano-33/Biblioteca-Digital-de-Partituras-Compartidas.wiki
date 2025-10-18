@@ -1,5 +1,28 @@
-## Dailys del desarrollo del proyecto
-En este apartado se muestra el correspondiente seguimiento del cumplimiento o desarrollo de las HU correspondientes del proyecto.
+# **DAILY N°6 - Sprint 1**
+
+**Fecha:** 25/09/2025 **Hora: 10:30 a.m.**  
+---
+**Invitados:** N.A.  
+
+**Asistentes:** (Developer) Camilo Lozano  
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU007](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU007)|Camilo Lozano|Se realizó el diseño inicial del módulo de notificaciones de nuevas partituras.|Falta definir endpoints del backend.|Configurar los endpoints y definir el flujo de notificación.|
+
+---
+
+# **DAILY N°5 - Sprint 1**
+
+**Fecha:** 24/09/2025 **Hora: 8:40 p.m.**  
+---
+**Invitados:** N.A.  
+
+**Asistentes:** (Developer) Camilo Lozano  
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU006](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU006)|Camilo Lozano|Se creó la estructura base para el módulo de valoraciones y comentarios.|Por ahora ninguno.|Iniciar la creación de los modelos de datos y entidades en el backend.|
 
 ---
 
@@ -13,9 +36,10 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|[HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)|Camilo Lozano|Se finalizó la interfaz en Flutter y se conectó parcialmente con el backend.|El error de subida de PDF persiste; el campo llega vacío en la base de datos.|Pasar la HU a deuda técnica para analizar y resolver el problema en el siguiente sprint.|
+|[HU005](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU005)|Camilo Lozano|Se diseñó la lógica de búsqueda de partituras por filtros y se configuró la base de datos de ejemplo.|Ninguno por ahora.|Iniciar desarrollo del backend con los filtros configurados.|
 
 ---
+
 # **DAILY N°3 - Sprint 1**
 
 **Fecha:** 21/09/2025 **Hora: 6:38 p.m.**  
@@ -26,9 +50,10 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|[HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)|Camilo Lozano|Se solucionó el problema de conexión con la base de datos y se implementaron validaciones de tamaño y formato del archivo PDF.|Persisten errores al momento de subir los archivos al servidor.|Implementar pruebas de carga y revisar el manejo de archivos en el backend.|
+|[HU004](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU004)|Camilo Lozano|Se creó la base para mostrar los detalles de las partituras y vincularlos con la interfaz principal.|Aún no se integran los datos reales.|Configurar endpoints del backend y establecer conexión.|
 
 ---
+
 # **DAILY N°2 - Sprint 1**
 
 **Fecha:** 19/09/2025 **Hora: 1:30 p.m.**  
@@ -39,7 +64,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|[HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)|Camilo Lozano|Se creó el controlador principal y las entidades del modelo; también se configuró la base de datos en Render.|Error de conexión con la base de datos.|Revisar la configuración de puertos y probar la conexión desde el backend.|
+|[HU002](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU002)|Camilo Lozano|Se definió la estructura de datos y se creó el formulario inicial para ingresar información del artista.|Campos de la base de datos aún no sincronizados.|Ajustar los nombres de los campos y conectar con la base de datos.|
 
 ---
 
@@ -53,6 +78,4 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|[HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)|Camilo Lozano|Se realizó el análisis inicial de los requerimientos funcionales para la subida de partituras (PDF).|Ninguno por ahora.|Iniciar la configuración del backend básico y crear la base de datos en Render.|
-
----
+|[HU001](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU001)|Camilo Lozano|Se analizaron los requerimientos para la subida de partituras en PDF y se planeó la estructura del backend.|Ninguno.|Iniciar el desarrollo del backend para la carga de archivos y la creación de la base de datos.|
