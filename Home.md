@@ -1,4 +1,4 @@
-Aplicación web que permite a músicos y estudiantes subir, buscar, organizar y descargar partituras clasificadas por instrumento, género y nivel de dificultad. Incluye módulos de gestión de usuarios, reseñas y comentarios para fomentar la colaboración y el aprendizaje musical.
+Aplicación web diseñada para músicos y estudiantes que facilita la gestión y el acceso a partituras digitales. La plataforma permite subir, buscar, organizar y descargar partituras clasificadas por instrumento, género y artista, ofreciendo una experiencia personalizada y eficiente para el aprendizaje y la práctica musical.
 
 | Integrantes              | Correo                                         | Rol           |
 |--------------------------|------------------------------------------------|---------------|
