@@ -15,6 +15,6 @@
 - [[Backlog]]
 
 --- 
-###[[Sprint Review]]
+### Sprint Review
 - [[Sprint Review #2]]
 
