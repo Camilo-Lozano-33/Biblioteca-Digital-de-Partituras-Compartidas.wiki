@@ -23,68 +23,43 @@ El objetivo de este segundo sprint fue implementar las descargas de partituras a
 
 ### Requerimientos Cumplidos
 
-#### HLU024 - Editar información del libro
-- **Descripción**: Como usuario, quiero poder editar toda la información de mis libros para mantener mis registros actualizados
-- **Criterios de Aceptación**:
-  - ✅ Formulario de edición con todos los campos editables
-  - ✅ Validación de campos obligatorios
-  - ✅ Preservación de datos existentes al editar
-  - ✅ Mensajes de confirmación de cambios
-  - ✅ Navegación de regreso al listado
+- RQ-5: Visualizacion de detalle
+- RQ-6: Edicion de partituras
+- RQ-7: Eliminación de partituras
+- RQ-8: búsqueda de partituras
+- RQ-9: Filtrado de partituras
+- RQ-10: Descarga de patituras
 
-#### HLU005 - Registro automático de fecha/hora
-- **Descripción**: Como usuario, quiero que el sistema registre automáticamente la fecha y hora de cada actualización para tener un historial de modificaciones
-- **Criterios de Aceptación**:
-  - ✅ Registro automático al crear libro
-  - ✅ Actualización automática al editar libro
-  - ✅ Formato de fecha/hora consistente
-  - ✅ Visualización en interfaz de usuario
+---
+### Demostración de funcionamiento
+https://www.youtube.com/watch?v=1LCj95Nv6aI&list=RD1LCj95Nv6aI&start_radio=1
+---
 
-### Evidencias de Funcionamiento
+### Resumen técnico de funcionalidades
 
-#### Funcionalidad de Edición
-- Formulario de edición completo con todos los campos
-- Preservación de datos existentes durante la edición
-- Validación de campos obligatorios
-- Mensajes de confirmación exitosa
+#### Frontend
+- Indicadores de subida de partituras
+- Pestaña para detalle de partituras donde la misma se puede descargar
+- Casillas en pantalla principal para búsqueda por compositor, canción, genero o instrumento
 
-#### Registro Automático
-- Timestamp automático al crear libros
-- Actualización automática al modificar libros
-- Formato de fecha/hora consistente en la interfaz
+#### Backend
+- Validación de descarga de PDF
+- Validación para los filtros y mostrar los elementos seleccionados
+- Validación mejorada para la subida de un nuevo PDF
 
-### Métricas del Sprint
 
-| Métrica | Valor |
+### Cumplimiento Sprint #2
+
+| Métrica | Resultado |
 |---|---|
-| Velocidad del equipo | 8 puntos |
+| Historias de usuario planteadas | 2 |
 | Historias completadas | 2/2 (100%) |
 | Tareas técnicas completadas | 2/2 (100%) |
-| Defectos identificados | 0 |
+| Porcentaje de cumplimiento | 100% |
 
-### Retrospectiva
-
-#### Aspectos Positivos
-- Excelente coordinación entre desarrolladores
-- Implementación eficiente de funcionalidades
-- Código bien estructurado y mantenible
-- Cumplimiento total del objetivo del sprint
-
-#### Lecciones Aprendidas
-- La comunicación constante mejora la eficiencia
-- La planificación detallada facilita la implementación
-- Las validaciones robustas mejoran la experiencia de usuario
 
 ### Próximos Pasos
 
-1. **Próximo Sprint**: Implementación de funcionalidades de búsqueda y filtrado
-2. **Refinamiento**: Mejoras menores en la interfaz de usuario
-3. **Pruebas**: Validación integral del sistema
+- Implementar edición y eliminacion de partituras de forma completa
+- implementar una mejor interfaz en cuanto a diseño para una mejor experiencia para el usuario 
 
----
-
-**Estado del Sprint**: ✅ COMPLETADO EXITOSAMENTE
-
----
-
-*Documento generado automáticamente - Sistema de Gestión de Proyectos*
