@@ -32,7 +32,7 @@ El objetivo de este segundo sprint fue implementar las descargas de partituras a
 
 ---
 ### Demostración de funcionamiento
-(https://drive.google.com/file/d/10lfgsmdI-H0iwNIKm0PFqV9Q0fAaJ3M5/view?usp=drive_link)
+[Video de Review Sprint #2](https://drive.google.com/file/d/10lfgsmdI-H0iwNIKm0PFqV9Q0fAaJ3M5/view?usp=drive_link)
 ---
 
 ### Resumen técnico de funcionalidades
