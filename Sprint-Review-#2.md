@@ -7,19 +7,19 @@
 | Campo | Detalle |
 |---|---|
 | Fecha | 22 de Octubre |
-| Hora | 8:30 PM |
-| Participantes | Developers: Ken Kagehira Kagehira, Juan Jose Nieto Rojas |
+| Hora | 10:00 PM |
+| Participantes | Developer: Camilo Lozano Castellanos |
 
 ### Objetivo del Sprint
 
-El objetivo fue implementar la funcionalidad completa de edición de libros y el registro automático de actualizaciones, permitiendo a los usuarios modificar toda la información de sus libros.
+El objetivo de este segundo sprint fue implementar las descargas de partituras anteriormente subidas y la busqueda/filtrado avanzado de las partituras.
 
 ### Historias de Usuario Entregadas
 
 | Código | Nombre de la Historia | Estado | Responsable |
 |---|---|---|---|
-| HLU024 | Editar información del libro | Completada | jinetor4@ucentral.edu.co |
-| HLU005 | Registro automático de fecha/hora | Completada | kkagehirak@ucentral.edu.co |
+| [HU004](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU004) | Descarga de partituras | Completada | klozanoc@ucentral.edu.co |
+| [HU005](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU005) | Búsqueda y filtrado | Completada | klozanoc@ucentral.edu.co |
 
 ### Requerimientos Cumplidos
 
