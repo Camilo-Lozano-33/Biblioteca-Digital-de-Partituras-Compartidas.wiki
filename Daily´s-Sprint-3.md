@@ -3,6 +3,48 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 ---
 
+# **DAILY N°4 - Sprint 3**
+
+**Fecha:** 6/11/2025 **Hora: 10:00 a.m.**  
+---
+**Invitados:** N.A.  
+
+**Asistentes:** (Developer) Camilo Lozano  
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU007](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU007)|Camilo Lozano| Finalización de historia de usuario| No hubo bloqueantes| Plantear los endpoints para HU006 en el backend|
+
+---
+
+# **DAILY N°3 - Sprint 3**
+
+**Fecha:** 4/11/2025 **Hora: 9:30 a.m.**  
+---
+**Invitados:** N.A.  
+
+**Asistentes:** (Developer) Camilo Lozano  
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU007](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU007)|Camilo Lozano| Corrección total de errores y validación de información mostrada| No hubo bloqueantes|Terminar la historia de usuario|
+
+---
+
+# **DAILY N°2 - Sprint 3**
+
+**Fecha:** 30/10/2025 **Hora: 5:00 p.m.**  
+---
+**Invitados:** N.A.  
+
+**Asistentes:** (Developer) Camilo Lozano  
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU007](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU007)|Camilo Lozano| Se implementaron la mayoría de diseños al front| Animaciones erróneas y bonotes que no llevan a ningún lado| Corregir dichos errores para continuar implementando la historia de usuario|
+
+---
+
 # **DAILY N°1 - Sprint 3**
 
 **Fecha:** 28/10/2025 **Hora: 9:00 a.m.**  
@@ -13,5 +55,5 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|[HU006](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU006)|Camilo Lozano|Se conecto el front con el back y se realizaron diferentes pruebas|No hubo bloqueantes.|Comenzar con planeacion de HU007|
+|[HU007](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU007)|Camilo Lozano|Se realizan los primeros bocetos de como se debe ver la apliacion al final|No hubo bloqueantes.|Comenzar a implementar dichos bocetos en Flutter|
 
