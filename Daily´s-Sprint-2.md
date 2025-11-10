@@ -13,7 +13,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|[HU006](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU006)|Camilo Lozano|Se conecto el front con el back y se realizaron diferentes pruebas|No hubo bloqueantes.|Comenzar con planeacion de HU007|
+|[HU005](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU005)|Camilo Lozano|Se conecto el front con el back y se realizaron diferentes pruebas|No hubo bloqueantes.|Comenzar con planeacion de HU006|
 
 ---
 
