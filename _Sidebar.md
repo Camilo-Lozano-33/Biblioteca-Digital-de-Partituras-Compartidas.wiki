@@ -20,6 +20,11 @@
 - [[Daily´s Sprint 1]]
 - [[Daily´s Sprint 2]]
 
+---
+### Retrospectiva
+- [[Retrospectiva Sprint 1]]
+- [[Retrospectiva Sprint 2]]
+
 --- 
 ### Sprint Review
 - [[Sprint Review #2]]
