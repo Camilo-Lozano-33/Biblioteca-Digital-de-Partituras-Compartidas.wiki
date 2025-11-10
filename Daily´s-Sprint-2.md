@@ -13,7 +13,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|[HU007](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU007)|Camilo Lozano|Se desarrolló el módulo de notificaciones para avisar al usuario cuando se agrega una nueva partitura del mismo compositor o instrumento.|No hubo bloqueantes.|Realizar pruebas de notificación en tiempo real y documentar la HU.|
+|[HU006](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU006)|Camilo Lozano|Se conecto el front con el back y se realizaron diferentes pruebas|No hubo bloqueantes.|Comenzar con planeacion de HU007|
 
 ---
 
