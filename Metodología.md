@@ -19,12 +19,6 @@ En este proyecto, se aplica Scrum para construir gradualmente una **biblioteca d
 - RQ-4: Diseño de la interfaz de carga.  
 - RQ-5: Mensajes de validación y error durante la subida.  
 
-**Entregables:**
-- Interfaz funcional para cargar archivos PDF.  
-- Validación del tipo de archivo y datos requeridos.  
-- Almacenamiento correcto de metadatos en la base de datos.  
-- Release `v0.1.0`.
-
 ---
 
 ### Sprint 2 
@@ -37,12 +31,6 @@ En este proyecto, se aplica Scrum para construir gradualmente una **biblioteca d
 - RQ-9: Estructura de base de datos para gestión de partituras.  
 - RQ-10: Validaciones de integridad en operaciones CRUD.  
 
-**Entregables:**
-- Lista interactiva de partituras con información básica.  
-- Vista detallada con metadatos y botón de descarga.  
-- Funciones de edición y eliminación operativas.  
-- Release `v0.2.0`.
-
 ---
 
 ### Sprint 3 
@@ -54,9 +42,3 @@ En este proyecto, se aplica Scrum para construir gradualmente una **biblioteca d
 - RQ-13: Diseño visual mejorado del listado y detalles.  
 - RQ-14: Descarga de partituras con registro interno de actividad.  
 - RQ-15: Documentación técnica y manual de usuario.  
-
-**Entregables:**
-- Búsqueda y filtros funcionales e integrados al listado.  
-- Sistema básico de registro de descargas.  
-- Interfaz refinada para una experiencia más intuitiva.  
-- Documentación completa y release final `v1.0.0`.
