@@ -4,7 +4,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 # **DAILY N°4 - Sprint 3**
 
-**Fecha:** 6/11/2025 **Hora: 10:00 a.m.**  
+**Fecha:** 11/11/2025 **Hora: 9:45 a.m.**  
 ---
 **Invitados:** N.A.  
 
@@ -12,7 +12,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|[HU007](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU007)|Camilo Lozano| Finalización de historia de usuario| No hubo bloqueantes| Plantear los endpoints para HU006 en el backend|
+|[HU006](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU006)|Camilo Lozano| Creacion de los endpoints y logica de backend| No hubo bloqueantes| Realizar pruebas y conectarlo al frontend|
 
 ---
 ---
