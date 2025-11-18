@@ -21,7 +21,7 @@ En este proyecto, se aplica Scrum para construir gradualmente una **biblioteca d
 
 ---
 
-### Sprint 2 
+### [Sprint 2](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/Backlog-Sprint-2) 
 **Objetivo:** permitir visualizar y gestionar las partituras subidas.  
 
 **Requerimientos principales:**
@@ -33,7 +33,7 @@ En este proyecto, se aplica Scrum para construir gradualmente una **biblioteca d
 
 ---
 
-### Sprint 3 
+### [Sprint 3](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/Backlog-Sprint-3) 
 **Objetivo:** mejorar la experiencia del usuario y optimizar la búsqueda y filtrado del contenido.  
 
 **Requerimientos principales:**
