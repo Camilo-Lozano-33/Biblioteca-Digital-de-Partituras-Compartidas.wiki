@@ -9,7 +9,7 @@ En este proyecto, se aplica Scrum para construir gradualmente una **biblioteca d
 
 ## Plan de Sprints – Biblioteca Digital de Partituras Compartidas
 
-### [Sprint 1] (https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/Backlog-Sprint-1)
+### [Sprint 1](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/Backlog-Sprint-1)
 **Objetivo:** establecer la estructura base de la aplicación y habilitar la subida de partituras con sus datos básicos.  
 
 **Requerimientos principales:**
