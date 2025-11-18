@@ -9,15 +9,15 @@ En este proyecto, se aplica Scrum para construir gradualmente una **biblioteca d
 
 ## Plan de Sprints – Biblioteca Digital de Partituras Compartidas
 
-### Sprint 1 
+### [Sprint 1] (https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/Backlog-Sprint-1)
 **Objetivo:** establecer la estructura base de la aplicación y habilitar la subida de partituras con sus datos básicos.  
 
 **Requerimientos principales:**
-- RQ-1: Subida de partituras en formato PDF.  
-- RQ-2: Registro de metadatos básicos (título, artista e instrumento).  
-- RQ-3: Validación de formato del archivo.  
-- RQ-4: Diseño de la interfaz de carga.  
-- RQ-5: Mensajes de validación y error durante la subida.  
+- RQ-1: Carga de partituras.  
+- RQ-2: Registro de información básica.  
+- RQ-3: Validación de duplicados.  
+- RQ-4: Lista general de partituras.  
+- RQ-5: Visualización de detalle.  
 
 ---
 
@@ -25,11 +25,11 @@ En este proyecto, se aplica Scrum para construir gradualmente una **biblioteca d
 **Objetivo:** permitir visualizar y gestionar las partituras subidas.  
 
 **Requerimientos principales:**
-- RQ-6: Listado general de partituras.  
-- RQ-7: Visualización de detalles de una partitura.  
-- RQ-8: Opción para editar y eliminar partituras subidas.  
-- RQ-9: Estructura de base de datos para gestión de partituras.  
-- RQ-10: Validaciones de integridad en operaciones CRUD.  
+- RQ-6: Edición de partituras.  
+- RQ-7: Eliminación de partituras.  
+- RQ-8: Búsqueda de partituras.  
+- RQ-9: Filtrado de partituras.  
+- RQ-10: Descarga de partituras.  
 
 ---
 
@@ -37,8 +37,8 @@ En este proyecto, se aplica Scrum para construir gradualmente una **biblioteca d
 **Objetivo:** mejorar la experiencia del usuario y optimizar la búsqueda y filtrado del contenido.  
 
 **Requerimientos principales:**
-- RQ-11: Búsqueda por coincidencia parcial (título, artista o instrumento).  
-- RQ-12: Filtros por instrumento o género musical.  
-- RQ-13: Diseño visual mejorado del listado y detalles.  
-- RQ-14: Descarga de partituras con registro interno de actividad.  
-- RQ-15: Documentación técnica y manual de usuario.  
+- RQ-11: Contador de partituras.  
+- RQ-12: Ordenamiento de partituras.  
+- RQ-13: Validación de campos.  
+- RQ-14: Mensaje de confirmación.  
+- RQ-15: Diseño Adaptable.  
