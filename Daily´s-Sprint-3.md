@@ -3,7 +3,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 # **DAILY N°7 - Sprint 3**
 
-**Fecha:** 18/11/2025 **Hora: 3:45 p.m.**  
+**Fecha:** 18/11/2025 **Hora: 9:42 a.m.**  
 ---
 **Invitados:** N.A.  
 
