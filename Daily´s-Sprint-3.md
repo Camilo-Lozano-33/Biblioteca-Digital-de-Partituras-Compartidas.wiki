@@ -1,8 +1,21 @@
 ## Dailys del desarrollo del proyecto
 En este apartado se muestra el correspondiente seguimiento del cumplimiento o desarrollo de las HU correspondientes del proyecto.
 
+# **DAILY N°6 - Sprint 3**
 
-# **DAILY N°4 - Sprint 3**
+**Fecha:** 13/11/2025 **Hora: 3:45 p.m.**  
+---
+**Invitados:** N.A.  
+
+**Asistentes:** (Developer) Camilo Lozano  
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|[HU006](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU006)|Camilo Lozano| Pruebas y conexion al frontend exitosas| No hubo bloqueantes| Realizar diseño del frontend para la HU|
+
+---
+
+# **DAILY N°5 - Sprint 3**
 
 **Fecha:** 11/11/2025 **Hora: 9:45 a.m.**  
 ---
@@ -14,7 +27,6 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 |--|--|--|--|--|
 |[HU006](https://github.com/Camilo-Lozano-33/Biblioteca-Digital-de-Partituras-Compartidas/wiki/HU006)|Camilo Lozano| Creacion de los endpoints y logica de backend| No hubo bloqueantes| Realizar pruebas y conectarlo al frontend|
 
----
 ---
 
 # **DAILY N°4 - Sprint 3**
