@@ -6,8 +6,10 @@ Aplicación web diseñada para músicos y estudiantes que facilita la gestión y
 | Giovanny Alexander Briceño    | [gbricenor@ucentral.edu.co](mailto:gbricenor@ucentral.edu.co) | Supervisor |
 
 --
+
 ### Demostración de funcionamiento
 [Video de Review Sprint #2](https://drive.google.com/file/d/10lfgsmdI-H0iwNIKm0PFqV9Q0fAaJ3M5/view?usp=drive_link)
+
 --
 
 ## Arquitectura General
