@@ -1,7 +1,7 @@
 ### Modelo Conceptual
 - [[Descripcion del proyecto]]
 - [[Metodología]]
-
+- [[Diagrama de despliegue]]
 ---
 ### Análisis
 - [[Requerimientos]]
