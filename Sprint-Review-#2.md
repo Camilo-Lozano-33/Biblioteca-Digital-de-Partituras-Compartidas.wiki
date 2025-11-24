@@ -6,7 +6,7 @@
 
 | Campo | Detalle |
 |---|---|
-| Fecha | 20 de Noviembre |
+| Fecha | 24 de Octubre |
 | Hora | 5:00 PM |
 | Participantes | Developer: Camilo Lozano Castellanos |
 
