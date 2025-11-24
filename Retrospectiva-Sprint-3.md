@@ -1,10 +1,10 @@
 | **Que se hizo bien**                  | **Que se hizo mal**               | **Que se aprendió**          | **Que se debe cambiar**        |
 |--------------------------------------|----------------------------------|------------------------------|---------------------------------|
-| Gestión de historias de usuario      | Integración backend-frontend     | Cumplimiento de plazos       | Balance de tareas               |
+| Buena gestion en las historias de usuario    | Pocos Daily´s     | Cumplimiento de plazos       | Subidas de codigo al repositorio               |
 | Análisis de requisitos               | Consistencia en revisiones       | Pruebas continuas            | Documentación de código         |
-| Pruebas de funcionalidad             | Distribución de tareas           | Redacción técnica            | Control de versiones            |
-| Estructura de código                 | Gestión del tiempo               | Estrategias de desarrollo    | Dedicación temporal             |
-| Desarrollo frontend                  | Enfoque y concentración          | Priorización                 | Consistencia en revisiones      |
-| Documentación                        | Configuración de entorno         | Documentación                | Distribución del trabajo        |
-| Evolución del proyecto               | Control de versiones             | Estructura de código         |                                 |
+| Pruebas de funcionalidad             | Gestion de tiempo         | Redacción técnica            | Control de versiones            |
+| Estructura de código                 | Enfoque y concentración               | Estrategias de desarrollo    | Dedicación temporal             |
+| Desarrollo frontend                  | Control de versiones        | Priorización                 | Consistencia en revisiones      |
+| Documentación                        |         | Documentación                | Distribución del trabajo        |
+| Evolución del proyecto               |            | Estructura de código         |                                 |
 | Resolución de problemas              |                                  |                              |                                 |
