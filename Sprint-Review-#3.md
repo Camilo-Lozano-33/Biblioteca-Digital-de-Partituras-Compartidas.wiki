@@ -6,8 +6,8 @@
 
 | Campo | Detalle |
 |---|---|
-| Fecha | 20 de Noviembre |
-| Hora | 11:00 PM |
+| Fecha | 24 de Noviembre |
+| Hora | 6:00 PM |
 | Participantes | Developer: Camilo Lozano Castellanos |
 
 ### Objetivo del Sprint
@@ -23,29 +23,28 @@ El objetivo de este tercer y ultimo sprint fue implementar la modificación de a
 
 ### Requerimientos Cumplidos
 
-- RQ-5: Visualizacion de detalle
-- RQ-6: Edicion de partituras
-- RQ-7: Eliminación de partituras
-- RQ-8: búsqueda de partituras
-- RQ-9: Filtrado de partituras
-- RQ-10: Descarga de patituras
+- RQ-11: Ordenamiento de partituras
+- RQ-12: Validación de campos
+- RQ-13: Mensaje de confirmación
+- RQ-14: Diseño Adaptable
 
 ---
 ### Demostración de funcionamiento
-[Video de Review Sprint #2](https://drive.google.com/file/d/10lfgsmdI-H0iwNIKm0PFqV9Q0fAaJ3M5/view?usp=drive_link)
+[Video de Review Sprint 3](https://drive.google.com/file/d/1ji2bup2PHDzevXs37e5eKKcZJOr_K6CP/view?usp=sharing)
 ---
 
 ### Resumen técnico de funcionalidades
 
 #### Frontend
-- Indicadores de subida de partituras
-- Pestaña para detalle de partituras donde la misma se puede descargar
-- Casillas en pantalla principal para búsqueda por compositor, canción, genero o instrumento
+- Diseño mucho más amigable y estético
+- Pestaña para modificar partitura
+- Botón para modificar
+- Botón para eliminar
 
 #### Backend
-- Validación de descarga de PDF
-- Validación para los filtros y mostrar los elementos seleccionados
-- Validación mejorada para la subida de un nuevo PDF
+- Validación de cambios realizados
+- Validación por si no se hace ningún tipo de cambio
+- Validación y eliminación de partitura
 
 
 ### Cumplimiento Sprint #2
@@ -60,6 +59,6 @@ El objetivo de este tercer y ultimo sprint fue implementar la modificación de a
 
 ### Próximos Pasos
 
-- Implementar edición y eliminacion de partituras de forma completa
-- implementar una mejor interfaz en cuanto a diseño para una mejor experiencia para el usuario 
+- Desplegar aplicación en la nube
+
 
