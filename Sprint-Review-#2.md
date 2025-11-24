@@ -6,8 +6,8 @@
 
 | Campo | Detalle |
 |---|---|
-| Fecha | 22 de Octubre |
-| Hora | 10:00 PM |
+| Fecha | 20 de Noviembre |
+| Hora | 5:00 PM |
 | Participantes | Developer: Camilo Lozano Castellanos |
 
 ### Objetivo del Sprint
